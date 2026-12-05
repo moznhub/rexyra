@@ -47,7 +47,7 @@ jobs:
         shell: pwsh
         run: installer/test-installer.ps1 -Msi rexyra.msi -OldMsi rexyra-earlier.msi
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: installer
@@ -109,7 +109,7 @@ jobs:
         shell: pwsh
         run: installer/test-installer.ps1 -Msi rexyra.msi -OldMsi previous.msi
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: upgrade-from-release
